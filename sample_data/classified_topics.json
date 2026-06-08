@@ -1,0 +1,256 @@
+[
+  {
+    "id": 156259,
+    "title": "New Claude limits make it useless",
+    "category": "discussions",
+    "tags": [
+      "anthropic"
+    ],
+    "reply_count": 16,
+    "views": 5164,
+    "url": "https://forum.cursor.com/t/new-claude-limits-make-it-useless/156259",
+    "issue_type": "Model / AI Quality",
+    "priority": "Critical",
+    "sentiment": "Frustrated",
+    "summary": "Users report Claude rate limits are too restrictive for daily work.",
+    "suggested_response": "Thank you for raising this. Our team is actively working with Anthropic on rate limit thresholds. Switching to GPT-4o or enabling Max Mode may help in the meantime.",
+    "needs_engineering": true
+  },
+  {
+    "id": 151439,
+    "title": "Why does Cursor consume an absurd amount of cache read tokens?",
+    "category": "discussions",
+    "tags": [
+      "context"
+    ],
+    "reply_count": 20,
+    "views": 2824,
+    "url": "https://forum.cursor.com/t/why-does-cursor-consume-an-absurd-amount-of-cache-read-tokens/151439",
+    "issue_type": "Performance Issue",
+    "priority": "High",
+    "sentiment": "Frustrated",
+    "summary": "Multiple users experiencing unexpectedly high cache read token consumption.",
+    "suggested_response": "This is a known concern we are investigating. We recommend adding large generated folders to .cursorignore to reduce token usage.",
+    "needs_engineering": true
+  },
+  {
+    "id": 159411,
+    "title": "Cursor is unusable on my M-series Mac with 64GB RAM",
+    "category": "discussions",
+    "tags": [
+      "performance",
+      "macos"
+    ],
+    "reply_count": 14,
+    "views": 312,
+    "url": "https://forum.cursor.com/t/cursor-is-unusable-on-my-m-series-mac-with-64gb-ram-anyone-else/159411",
+    "issue_type": "Bug Report",
+    "priority": "High",
+    "sentiment": "Frustrated",
+    "summary": "Cursor crashes on Apple Silicon Macs despite abundant RAM.",
+    "suggested_response": "We are sorry you are experiencing this. Could you share your Cursor version and macOS version and attach the crash log from Help > Open Logs Folder.",
+    "needs_engineering": true
+  },
+  {
+    "id": 155663,
+    "title": "Composer 2 Feedback",
+    "category": "discussions",
+    "tags": [
+      "mcp",
+      "composer"
+    ],
+    "reply_count": 34,
+    "views": 1069,
+    "url": "https://forum.cursor.com/t/composer-2-feedback/155663",
+    "issue_type": "Feature Request",
+    "priority": "Medium",
+    "sentiment": "Neutral",
+    "summary": "Community thread collecting feedback on Composer 2 including plan mode and MCP integration.",
+    "suggested_response": "Thank you for the detailed feedback on Composer 2. Our product team reviews community feedback threads like this directly.",
+    "needs_engineering": false
+  },
+  {
+    "id": 159142,
+    "title": "GPT 5.5 Max or Opus 4.7 Max?",
+    "category": "discussions",
+    "tags": [
+      "max-mode",
+      "anthropic"
+    ],
+    "reply_count": 8,
+    "views": 1109,
+    "url": "https://forum.cursor.com/t/gpt-5-5-max-or-opus-4-7-max/159142",
+    "issue_type": "General Discussion",
+    "priority": "Low",
+    "sentiment": "Neutral",
+    "summary": "Users comparing GPT 5.5 Max vs Claude Opus 4.7 Max for coding tasks.",
+    "suggested_response": "Both models excel in different scenarios. GPT 5.5 Max performs better on rapid iteration while Opus 4.7 Max shines on complex reasoning. Try both on your specific codebase.",
+    "needs_engineering": false
+  },
+  {
+    "id": 153016,
+    "title": "Team Seat Management Best Practices",
+    "category": "discussions",
+    "tags": [
+      "teams-enterprise"
+    ],
+    "reply_count": 14,
+    "views": 410,
+    "url": "https://forum.cursor.com/t/team-seat-management-best-practices-how-do-you-handle-member-changes/153016",
+    "issue_type": "Billing / Account",
+    "priority": "Medium",
+    "sentiment": "Neutral",
+    "summary": "Enterprise admins asking for guidance on seat reassignment and billing adjustments.",
+    "suggested_response": "When removing a member their seat becomes available immediately and billing is prorated to the day. Reach out to hi@cursor.com for enterprise billing support.",
+    "needs_engineering": false
+  },
+  {
+    "id": 160186,
+    "title": "Terrible agent speed on poor internet connections",
+    "category": "discussions",
+    "tags": [
+      "performance"
+    ],
+    "reply_count": 2,
+    "views": 40,
+    "url": "https://forum.cursor.com/t/terrible-agent-speed-on-poor-internet-connections/160186",
+    "issue_type": "Performance Issue",
+    "priority": "Medium",
+    "sentiment": "Frustrated",
+    "summary": "Cursor agent becomes extremely slow on high latency connections.",
+    "suggested_response": "Cursor agents make multiple round-trips to our servers which amplifies latency. Disabling auto-indexing in Settings can help reduce network load.",
+    "needs_engineering": true
+  },
+  {
+    "id": 159089,
+    "title": "Critical Decline in Performance After Recent Updates",
+    "category": "discussions",
+    "tags": [
+      "context",
+      "composer"
+    ],
+    "reply_count": 1,
+    "views": 101,
+    "url": "https://forum.cursor.com/t/critical-decline-in-performance-looking-for-answers-on-recent-updates/159089",
+    "issue_type": "Bug Report",
+    "priority": "High",
+    "sentiment": "Frustrated",
+    "summary": "User reports significant degradation in code suggestion quality after recent updates.",
+    "suggested_response": "Performance regressions after updates are something we take seriously. Could you tell us which version you updated from and to and whether switching models in Composer shows the same decline.",
+    "needs_engineering": true
+  },
+  {
+    "id": 160370,
+    "title": "Token usage is too fast",
+    "category": "discussions",
+    "tags": [],
+    "reply_count": 1,
+    "views": 47,
+    "url": "https://forum.cursor.com/t/token-usage-is-too-fast/160370",
+    "issue_type": "Billing / Account",
+    "priority": "High",
+    "sentiment": "Frustrated",
+    "summary": "User reports token quota is being consumed much faster than expected.",
+    "suggested_response": "Could you check Settings > Usage to see which operations are consuming the most tokens. If usage looks anomalous please email hi@cursor.com and we will audit your usage logs.",
+    "needs_engineering": true
+  },
+  {
+    "id": 155139,
+    "title": "High Load Issue on Cursor",
+    "category": "discussions",
+    "tags": [],
+    "reply_count": 5,
+    "views": 201,
+    "url": "https://forum.cursor.com/t/high-load-issue-on-cursor/155139",
+    "issue_type": "Performance Issue",
+    "priority": "High",
+    "sentiment": "Frustrated",
+    "summary": "Cursor causing high CPU and memory load making other applications sluggish.",
+    "suggested_response": "Could you share your OS, machine specs, and Cursor version. Does disabling code indexing reduce the load? This helps us determine if it is an indexing or rendering issue.",
+    "needs_engineering": true
+  },
+  {
+    "id": 158911,
+    "title": "Deepseek v4 came out",
+    "category": "discussions",
+    "tags": [],
+    "reply_count": 5,
+    "views": 3214,
+    "url": "https://forum.cursor.com/t/deepseek-v4-came-out/158911",
+    "issue_type": "Feature Request",
+    "priority": "Medium",
+    "sentiment": "Positive",
+    "summary": "Community asking about Deepseek v4 availability in Cursor.",
+    "suggested_response": "We are aware of the Deepseek v4 release and are evaluating it for integration. We will announce new model additions in the Announcements category.",
+    "needs_engineering": false
+  },
+  {
+    "id": 159398,
+    "title": "Student plan ended - did anyone keep legacy requests?",
+    "category": "discussions",
+    "tags": [
+      "students"
+    ],
+    "reply_count": 6,
+    "views": 251,
+    "url": "https://forum.cursor.com/t/student-plan-ended-did-anyone-keep-the-legacy-500-requests-or-get-moved-to-the-new-usage-based-plan/159398",
+    "issue_type": "Billing / Account",
+    "priority": "High",
+    "sentiment": "Frustrated",
+    "summary": "Students confused about plan migration after student plan expiry.",
+    "suggested_response": "Students whose plans expired were migrated to the usage-based free tier. If you believe your quota was incorrectly handled please email hi@cursor.com with your account email.",
+    "needs_engineering": false
+  },
+  {
+    "id": 160263,
+    "title": "Finding skills/rules above the project root in monorepo",
+    "category": "discussions",
+    "tags": [
+      "rules",
+      "monorepo"
+    ],
+    "reply_count": 2,
+    "views": 25,
+    "url": "https://forum.cursor.com/t/finding-skills-rules-in-the-same-repo-above-the-project-root/160263",
+    "issue_type": "Setup / Installation",
+    "priority": "Medium",
+    "sentiment": "Neutral",
+    "summary": "User struggling to configure Cursor rules from parent directories in a monorepo.",
+    "suggested_response": "Currently Cursor looks for .cursor/rules relative to the workspace root. A workaround is to open the parent directory as your workspace root and use .cursorignore to exclude unrelated packages.",
+    "needs_engineering": false
+  },
+  {
+    "id": 159964,
+    "title": "Opus 4.7 Not Utilizing SubAgent Optimally",
+    "category": "discussions",
+    "tags": [
+      "subagents"
+    ],
+    "reply_count": 1,
+    "views": 51,
+    "url": "https://forum.cursor.com/t/opus-4-7-not-utilizing-subagent-optimally/159964",
+    "issue_type": "Model / AI Quality",
+    "priority": "Medium",
+    "sentiment": "Neutral",
+    "summary": "User observing Opus 4.7 does not efficiently delegate to sub-agents in plan mode.",
+    "suggested_response": "Could you share an example prompt where you see suboptimal delegation. Specific examples help us determine if this is a model behaviour or a Cursor orchestration issue.",
+    "needs_engineering": true
+  },
+  {
+    "id": 159945,
+    "title": "Cursor Agents is looking really good",
+    "category": "discussions",
+    "tags": [
+      "cloud-agents"
+    ],
+    "reply_count": 1,
+    "views": 70,
+    "url": "https://forum.cursor.com/t/cursor-agents-is-looking-really-good/159945",
+    "issue_type": "General Discussion",
+    "priority": "Low",
+    "sentiment": "Positive",
+    "summary": "User sharing positive feedback about Cursor Cloud Agents feature.",
+    "suggested_response": "Thrilled to hear you are loving Cursor Agents! If you have specific workflows you would like improved drop them in the Ideas category.",
+    "needs_engineering": false
+  }
+]
